@@ -8,7 +8,7 @@
 ;; Package-Requires: ((emacs "27.1"))
 ;; Keywords: outlines, markdown, convenience, wp
 ;; URL: https://github.com/vv111y/org-markdown.el
-;; SPDX-License-Identifier: MIT
+;; SPDX-License-Identifier: LicenseRef-MITNC-1.0
 
 ;;; Commentary:
 

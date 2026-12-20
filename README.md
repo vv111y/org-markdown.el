@@ -181,4 +181,4 @@ make clean
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE) (source-available). Earlier revisions distributed under MIT retain their original license; this change does not alter third-party licensing.
